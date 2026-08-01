@@ -59,10 +59,11 @@ Key outcomes include:
 
 | Dataset | Source | Records |
 |---------|--------|---------:|
-| EM-DAT International Disaster Database | CRED | ~4400 |
-| UN OCHA Financial Tracking Service (FTS) | United Nations OCHA | ~85,000 |
-| World Development Indicators | World Bank | ~16,000 |
-| Country Metadata | Kaggle | ~200 |
+| EM-DAT International Disaster Database | CRED | ~4500 |
+| UN OCHA Financial Tracking Service (FTS) | United Nations OCHA | ~227,474 |
+| GDP | World Bank | ~300 |
+| Country Metadata | Kaggle | ~250|
+| Population| World Bank Population Data | ~270 |
 
 **Total Records Analyzed:** **127,000+**
 

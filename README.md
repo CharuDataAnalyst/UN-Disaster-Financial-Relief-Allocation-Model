@@ -69,28 +69,7 @@ Key outcomes include:
 
 ---
 
-## Architecture
-
-```text
-Raw Datasets
-      │
-      ▼
-Excel Data Cleaning
-      │
-      ▼
-SQL Data Integration
-      │
-      ▼
-Python Data Analysis
-      │
-      ▼
-Power BI Dashboard
-      │
-      ▼
-Business Insights & Recommendations
-```
-
----
+![Client Profitability Dashboard](https://raw.githubusercontent.com/CharuDataAnalyst/Client-Profitability-Resource-Allocation-Optimizer/main/client%20dashboard.png)
 
 ## Project Workflow
 
@@ -104,3 +83,5 @@ Business Insights & Recommendations
 
 
 ```
+
+

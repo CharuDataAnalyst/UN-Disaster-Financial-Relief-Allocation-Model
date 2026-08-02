@@ -69,7 +69,8 @@ Key outcomes include:
 
 ---
 
-![Client Profitability Dashboard](https://raw.githubusercontent.com/CharuDataAnalyst/Client-Profitability-Resource-Allocation-Optimizer/main/client%20dashboard.png)
+![Client Profitability Dashboard](https://github.com/CharuDataAnalyst/UN-Disaster-Financial-Relief-Allocation-Model/blob/main/global%20overview.png)
+
 
 ## Project Workflow
 

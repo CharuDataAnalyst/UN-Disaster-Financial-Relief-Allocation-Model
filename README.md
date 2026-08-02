@@ -72,17 +72,7 @@ Key outcomes include:
 ![Client Profitability Dashboard](https://github.com/CharuDataAnalyst/UN-Disaster-Financial-Relief-Allocation-Model/blob/main/global%20overview.png)
 
 
-## Project Workflow
+![Client Profitability Dashboard](https://github.com/CharuDataAnalyst/UN-Disaster-Financial-Relief-Allocation-Model/blob/main/fund.png)
 
-1. Collect disaster, funding, and country datasets.
-2. Clean and standardize data in Excel.
-3. Merge datasets using SQL joins and aggregations.
-4. Perform exploratory analysis and feature engineering in Python.
-5. Design a Power BI data model and calculate KPIs.
-6. Build interactive dashboards for disaster response analysis.
-7. Deliver actionable insights for governments and humanitarian organizations.
-
-
-```
 
 

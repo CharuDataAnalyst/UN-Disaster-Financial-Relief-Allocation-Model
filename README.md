@@ -6,6 +6,11 @@ A business intelligence solution that integrates global disaster events, humanit
 
 ---
 
+![Client Profitability Dashboard](https://github.com/CharuDataAnalyst/UN-Disaster-Financial-Relief-Allocation-Model/blob/main/global%20overview.png)
+
+
+![Client Profitability Dashboard](https://github.com/CharuDataAnalyst/UN-Disaster-Financial-Relief-Allocation-Model/blob/main/fund.png)
+
 ## Business Problem
 
 Every year, thousands of disasters affect millions of people worldwide. Although governments and humanitarian agencies allocate billions in relief funding, delays and unequal resource distribution often reduce the effectiveness of emergency response. Data is fragmented across multiple sources, making it difficult to identify high-risk regions, monitor funding utilization, and prioritize relief efforts.
@@ -69,10 +74,7 @@ Key outcomes include:
 
 ---
 
-![Client Profitability Dashboard](https://github.com/CharuDataAnalyst/UN-Disaster-Financial-Relief-Allocation-Model/blob/main/global%20overview.png)
 
-
-![Client Profitability Dashboard](https://github.com/CharuDataAnalyst/UN-Disaster-Financial-Relief-Allocation-Model/blob/main/fund.png)
 
 
 
